@@ -309,3 +309,7 @@ Todas as rotas da API são prefixadas com `/api`.
     ```json
     { "mensagem": "Senha redefinida com sucesso!" }
     ```
+
+## Testar as leituras
+
+Use Node.js 22. Rode `npm ci` e `npm test` na raiz. Os testes simulam o banco e cobrem as transições em 50, 65 e 80 dB, salas sem leituras e falhas de consulta. O GitHub Actions também verifica a sintaxe do servidor.
